@@ -31,7 +31,7 @@ cd my-leads
 ### Step 2: Install the skill
 
 ```powershell
-npx skills add gauravk310/LeadGen --skill leadgen
+npx skills add gaura7k/LeadGen --skill leadgen
 ```
 
 > You can also install manually by copying `.agents/skills/leadgen/` into your project.
